@@ -5,7 +5,7 @@ name: boim
 label:
   en_US: BOIM — Korean Business Finder
 description:
-  en_US: Find businesses in South Korea (2.7M+, all industries), public-procurement vendors with BOIM (boim.io). Read-only, no API key; every result links to its source.
+  en_US: Find businesses in South Korea (2.7M+, all industries), vendor cards that businesses registered themselves, with BOIM (boim.io). Read-only, no API key; every result links to its source.
 icon: icon.svg
 tags:
   - search

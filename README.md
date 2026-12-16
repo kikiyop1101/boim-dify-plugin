@@ -1,13 +1,13 @@
 # BOIM — Korean Business Finder
 
-Search businesses in South Korea and public-procurement vendors from Dify agents, chatflows and workflows. The data comes from [BOIM](https://boim.io) (boim.io), a read-only directory built on Korean government open data, and every result carries its source URL.
+Search businesses in South Korea and vendor cards that businesses registered themselves from Dify agents, chatflows and workflows. The data comes from [BOIM](https://boim.io) (boim.io), a read-only directory built on Korean government open data, and every result carries its source URL.
 
 ## Tools
 
 | Tool | What it finds | Example input |
 |---|---|---|
 | Find Local Businesses (`find_businesses`) | Operating businesses of any industry, more than 2.7 million nationwide in 247 sub-categories, by city, district or neighborhood plus industry or name. Name, industry and neighborhood only (no street address or phone). | region `세종 보람동`, category `미용실` (hair salon) |
-| Find Vendors (`search_vendors`) | 76,000+ vendor cards from Public Procurement Service data (contract items and the last 12 months of public deliveries, every item category), with National Tax Service business status and details businesses registered on BOIM. | category `안내판` (signboards), region `세종` |
+| Find Vendors (`search_vendors`) | Vendor cards that shops and companies registered on BOIM themselves (what they do, service area, contact, price notes), with National Tax Service business status. | category `간판` (signs), region `세종` |
 
 Each call returns up to 5 results, the total count, a link to the full public list on boim.io and a citation line. Businesses are listed alphabetically (businesses that registered on BOIM come first), vendors by relevance and card completeness with a daily shuffle. The order is not a ranking, rating or paid placement.
 
@@ -19,7 +19,7 @@ Each call returns up to 5 results, the total count, a link to the full public li
 
 ## Usage
 
-- **Agent / Chatflow**: ask in Korean or English, for example `세종 보람동 미용실 알려 줘` or "Find cafés in Seoul Gangnam-gu". The model fills in the region, industry or item, and name.
+- **Agent / Chatflow**: ask in Korean or English, for example `세종 보람동 미용실 알려 줘` or "Find cafés in Seoul Gangnam-gu". The model fills in the region, industry or what they do, and name.
 - **Workflow**: map your variables to the tool inputs. Each tool returns a readable summary in `text` and BOIM's full structured result in `json` (URLs, counts, `more`, `cite`, verification `checks` for vendors).
 - Write regions the Korean way: province + city/district, optionally a neighborhood (`서울 강남구`, `대전 유성구`, `세종 보람동`). Romanized names such as `Seoul Gangnam-gu` also work.
 - Phone numbers, websites and prices appear only when a business registered them on BOIM.
@@ -30,7 +30,7 @@ The plugin connects to one fixed endpoint, `https://boim.io/api/mcp` (BOIM's pub
 
 ## Data sources
 
-Korean government open data published on data.go.kr: Small Enterprise and Market Service store data (all-industry businesses), Public Procurement Service shopping-mall items, deliveries and contracts (vendor cards), and National Tax Service business status. BOIM does not publish representative names, street addresses or business registration numbers.
+Korean government open data published on data.go.kr: Small Enterprise and Market Service store data (all-industry businesses), National Tax Service business status, plus the vendor cards that businesses registered on BOIM themselves. BOIM does not publish representative names, street addresses or business registration numbers.
 
 ## Privacy
 

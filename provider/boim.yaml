@@ -4,7 +4,7 @@ identity:
   label:
     en_US: BOIM — Korean Business Finder
   description:
-    en_US: Korean businesses (2.7M+, all industries), public-procurement vendors from Korean government open data. Read-only, no API key.
+    en_US: Korean businesses (2.7M+, all industries), vendor cards that businesses registered themselves. Read-only, no API key.
   icon: icon.svg
   tags:
     - search

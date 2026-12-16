@@ -14,7 +14,7 @@ Each tool call sends one HTTPS request to `https://boim.io/api/mcp` containing:
 
 - the tool name (`find_businesses` or `search_vendors`);
 - the search arguments filled in by the user or the model: region, industry or item, business name or
-  keyword, certification (each trimmed to 100 characters);
+  keyword (each trimmed to 100 characters);
 - a fixed result limit (5) and the User-Agent `boim-dify-plugin/<version>`.
 
 No conversation text, user identifiers, files, Dify credentials or other workflow data are sent.
@@ -40,7 +40,7 @@ and Supabase Inc. (database in Seoul, [privacy policy](https://supabase.com/priv
 ## What the plugin returns
 
 Results are public information from Korean government open data (business name, industry,
-neighborhood, public-procurement records) and details that businesses chose to
+neighborhood) and details that businesses chose to
 publish on BOIM. BOIM does not publish representative names, street addresses or business registration
 numbers.
 
