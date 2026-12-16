@@ -10,7 +10,7 @@ from typing import Any
 import httpx
 
 MCP_URL = "https://boim.io/api/mcp"
-USER_AGENT = "boim-dify-plugin/0.0.1"
+USER_AGENT = "boim-dify-plugin/0.0.2"
 TIMEOUT_SECONDS = 20
 MAX_ARGUMENT_CHARS = 100
 RESULT_LIMIT = 5  # BOIM returns up to 5 results per call without a key; the rest is linked in `more`
