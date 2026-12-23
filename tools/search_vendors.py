@@ -15,7 +15,6 @@ def describe(item: dict[str, Any]) -> str:
         item.get("region"),
         f"region match: {item['match']}" if item.get("match") else None,
         ("what they do: " + ", ".join(items[:6]) + (" …" if len(items) > 6 else "")) if items else None,
-        item.get("business_status"),
         ("tags: " + ", ".join(item["tags"][:5])) if item.get("tags") else None,
         f"service area: {registered['service_area']}" if registered.get("service_area") else None,
         f"phone: {registered['phone']}" if registered.get("phone") else None,

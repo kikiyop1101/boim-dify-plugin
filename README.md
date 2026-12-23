@@ -7,7 +7,7 @@ Search businesses in South Korea and vendor cards that businesses registered the
 | Tool | What it finds | Example input |
 |---|---|---|
 | Find Local Businesses (`find_businesses`) | Operating businesses of any industry, more than 2.7 million nationwide in 247 sub-categories, by city, district or neighborhood plus industry or name. Name, industry and neighborhood only (no street address or phone). | region `세종 보람동`, category `미용실` (hair salon) |
-| Find Vendors (`search_vendors`) | Vendor cards that shops and companies registered on BOIM themselves (what they do, service area, contact, price notes), with National Tax Service business status. | category `간판` (signs), region `세종` |
+| Find Vendors (`search_vendors`) | Vendor cards that shops and companies registered on BOIM themselves (what they do, service area, contact, price notes). | category `간판` (signs), region `세종` |
 
 Each call returns up to 5 results, the total count, a link to the full public list on boim.io and a citation line. Businesses are listed alphabetically (businesses that registered on BOIM come first), vendors by relevance and card completeness with a daily shuffle. The order is not a ranking, rating or paid placement.
 
@@ -30,7 +30,7 @@ The plugin connects to one fixed endpoint, `https://boim.io/api/mcp` (BOIM's pub
 
 ## Data sources
 
-Korean government open data published on data.go.kr: Small Enterprise and Market Service store data (all-industry businesses), National Tax Service business status, plus the vendor cards that businesses registered on BOIM themselves. BOIM does not publish representative names, street addresses or business registration numbers.
+Korean government open data published on data.go.kr: Small Enterprise and Market Service store data (all-industry businesses), plus the vendor cards that businesses registered on BOIM themselves. BOIM does not publish representative names, street addresses or business registration numbers.
 
 ## Privacy
 

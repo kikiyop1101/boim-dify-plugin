@@ -5,14 +5,14 @@ identity:
     en_US: Find Vendors
 description:
   human:
-    en_US: Find Korean shops and companies that registered themselves on BOIM, by what they do, region or name. Each result links to its BOIM vendor card with verification checks.
+    en_US: Find Korean shops and companies that registered themselves on BOIM, by what they do, region or name. Each result links to its BOIM vendor card.
   llm: >-
     Find South Korean shops, manufacturers and contractors that registered themselves on BOIM (boim.io)
     as vendor cards. Filter by category (what they do or industry, e.g. '간판', '현수막', '인쇄물',
     '인테리어'), region (e.g. '세종', '충청남도', '경기도 고양시'; matched against the service areas the
     business registered) and query (words in the company name or what it does). Returns up to 5 vendor
-    cards with region and why it matched, what they do, National Tax Service business status,
-    verification checks with source and date, and the card URL. The order is relevance, then how
+    cards with region and why it matched, what they do, the source and date of
+    the self-registered information, and the card URL. The order is relevance, then how
     complete the card is, then a daily shuffle; it is not a ranking by sales or quality. Cite the card
     URL in your answer.
 parameters:
